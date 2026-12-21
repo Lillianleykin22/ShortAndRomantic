@@ -16,9 +16,17 @@ h1{
     padding: 30px;
     border-radius: 20px;
     box-shadow: 2px 2px 4px #000;
+}
+.screen{
+    display: none;
+}
+.screen.active{
+    display: block;
+}
+.opening.active{
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 10px;
 }
 input{
     padding: 12px;
