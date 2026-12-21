@@ -46,3 +46,12 @@ button{
 button:hover{
     background-color: #ff4d6d;
 }
+@media (max-width: 600px) {
+    .opening{
+        margin: 0 15px;
+        padding: 20px;
+    }
+    h1{
+        font-size: 36px;
+    }
+}
